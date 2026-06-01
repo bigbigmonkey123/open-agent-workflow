@@ -1,0 +1,14 @@
+# Default maintainers for Open Agent Workflow.
+# Replace or extend with team handles as the project grows.
+
+* @bigbigmonkey123
+
+# Review-sensitive areas
+/bridges/ @bigbigmonkey123
+/scripts/ @bigbigmonkey123
+/templates/ @bigbigmonkey123
+/docs/bridge-protocol.md @bigbigmonkey123
+/docs/workflow.md @bigbigmonkey123
+/.github/workflows/ @bigbigmonkey123
+/.gitleaks.toml @bigbigmonkey123
+/SECURITY.md @bigbigmonkey123
