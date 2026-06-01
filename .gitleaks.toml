@@ -1,0 +1,37 @@
+title = "open-agent-workflow custom denylist"
+
+[[allowlists]]
+description = "allow scanner rule files to contain denylist examples"
+paths = [
+  '''^\.gitleaks\.toml$''',
+  '''^scripts/secret-scan\.sh$''',
+  '''^\.claude-bridge/'''
+]
+
+[[allowlists]]
+description = "allow RFC 5737 documentation IP ranges"
+regexes = [
+  '''192\.0\.2\.\d{1,3}''',
+  '''198\.51\.100\.\d{1,3}''',
+  '''203\.0\.113\.\d{1,3}'''
+]
+
+[[rules]]
+id = "private-user-path"
+description = "Private absolute user paths must not appear in public core"
+regex = '''/Users/frank|/home/frank|C:\\Users\\frank'''
+
+[[rules]]
+id = "private-project-markers"
+description = "Known private project markers"
+regex = '''(?i)(tk007|tkassis|leadjia|smm-panel|frostcore|tiktok)'''
+
+[[rules]]
+id = "private-provider-markers"
+description = "Private provider and memory endpoints"
+regex = '''(?i)(aihuangniu|sub2\.aihuangniu|mem0_api_url|MEM0_PASSWORD)'''
+
+[[rules]]
+id = "raw-ip-address"
+description = "Raw IP addresses should be documentation ranges or placeholders"
+regex = '''\b(?:\d{1,3}\.){3}\d{1,3}\b'''
