@@ -11,7 +11,7 @@ Open Agent Workflow is a bridge-protocol-driven, multi-agent development workflo
 ## Quick Start
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/bigbigmonkey123/open-agent-workflow
 cd open-agent-workflow
 ./scripts/install.sh --dry-run
 ./scripts/check-env.sh
